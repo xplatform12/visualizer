@@ -8,6 +8,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 option(VISUALIZER_BUILD_APP "Build desktop visualizer app" ON)
 option(VISUALIZER_BUILD_PLUGIN "Build VST3 bridge plugin" OFF)
+option(VISUALIZER_PORTABLE_WINDOWS_BUILD "Statically link MSVC runtime and bundle redistributable DLLs" ON)
 
 set(VISUALIZER_JUCE_PATH "D:/dev/JUCE" CACHE PATH "Path to JUCE checkout")
 set(VISUALIZER_HAS_JUCE OFF)
